@@ -2,46 +2,58 @@ Dataset Overview
 
 1. Dataset Name
 
-Retail Sales Dataset
+UCI Online Retail Dataset
 
 2. Source
 
-GitHub – Retail Sales Dataset
+UCI Machine Learning Repository – Online Retail Dataset
 
-Dataset Link: https://github.com/TeeshaMahesh/eda-retail-sales-dataset/blob/main/retail_sales_dataset.csv
+Dataset Reference: https://archive.ics.uci.edu/dataset/352/online+retail
+
+GitHub Sample: https://github.com/rkharwar-nv/dataset_analysis/blob/main/samples/uci-online-retail-sample.csv
 
 3. Dataset Description
 
-This dataset contains retail transaction records that can be used to explore customer purchasing behaviour, product performance and sales patterns.
+The UCI Online Retail Dataset contains historical transaction records from a UK-based online retail business.
+
+The original dataset contains approximately 541,909 transaction records covering December 2010 to December 2011.
 
 4. Key Data Fields
 
 Column	Description
-Transaction ID	Unique transaction identifier
-Customer ID	Customer identifier
-Date	Transaction date
-Product Category	Category of purchased product
+InvoiceNo	Unique invoice or transaction number
+StockCode	Product code
+Description	Product description
 Quantity	Number of items purchased
-Price	Price per item
-Total Amount	Total transaction value
+InvoiceDate	Transaction date and time
+UnitPrice	Price per item
+CustomerID	Customer identifier
+Country	Customer’s country
 
 5. Project Objectives
 
 The dataset will be used to:
 
 * Analyse customer purchasing behaviour.
-* Identify repeat purchasing patterns.
-* Understand product category performance.
-* Calculate basic sales metrics.
-* Explore potential customer retention opportunities.
+* Identify repeat customers.
+* Calculate repeat purchase frequency.
+* Understand purchasing patterns over time.
+* Analyse sales performance.
+* Explore customer retention opportunities.
 
-6. Limitations
+6. Dataset Suitability
 
-* The dataset is relatively small.
-* It may not represent the behaviour of all e-commerce customers.
-* Customer retention findings will depend on the available transaction history.
-* Any conclusions will be limited to the information available in the dataset.
+The dataset includes customer identifiers and transaction dates, making it suitable for investigating repeat purchases and customer purchasing behaviour.
 
-7. Status
+The full dataset will be used for detailed analysis. The smaller GitHub sample is intended only for initial inspection.
 
-Dataset source identified. Data inspection and validation pending.
+7. Limitations
+
+* The data represents a UK-based retailer, not the Indian e-commerce market.
+* The dataset covers a historical period from 2010 to 2011.
+* Customer retention findings will be limited to the available transaction history.
+* Returns and cancelled transactions will require appropriate treatment during analysis.
+
+8. Status
+
+Dataset selected. Full dataset analysis pending.
