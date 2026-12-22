@@ -1,47 +1,36 @@
-– E-commerce Product Analytics & Customer Retention
-– SQL Analysis Queries
-– Dataset: Retail Sales Dataset
+/*
+PROJECT: E-commerce Product Analytics & Customer Retention
+FILE: SQL-Queries.sql
+DIALECT: Microsoft SQL Server (T-SQL)
 
-– 1. View all records
-SELECT *
-FROM retail_sales;
+EXPECTED TABLE:
+    dbo.online_retail_cleaned
 
-– 2. Count total transactions
-SELECT COUNT(*) AS total_transactions
-FROM retail_sales;
+EXPECTED COLUMNS:
+    InvoiceNo, StockCode, Description, Quantity, InvoiceDate,
+    UnitPrice, CustomerID, Country, Revenue
 
-– 3. Count unique customers
-SELECT COUNT(DISTINCT customer_id) AS unique_customers
-FROM retail_sales;
+IMPORTANT:
+- Import the cleaned CSV into SQL Server and name the table dbo.online_retail_cleaned.
+- InvoiceNo is text. CustomerID should be numeric; InvoiceDate should be date/datetime.
+- One row is a product line, not a whole customer purchase.
+- Count DISTINCT InvoiceNo per CustomerID when measuring purchases.
+- These queries analyse the supplied positive-sales dataset. Cancellation reversals
+  have not yet been reconciled, so revenue is gross positive-sales revenue.
+*/
 
-– 4. Calculate total revenue
-SELECT SUM(total_amount) AS total_revenue
-FROM retail_sales;
-
-– 5. Analyse sales by product category
+-- 1. Check the imported dataset
 SELECT
-product_category,
-SUM(total_amount) AS category_revenue
-FROM retail_sales
-GROUP BY product_category
-ORDER BY category_revenue DESC;
+    COUNT(*) AS transaction_line_rows,
+    COUNT(DISTINCT CustomerID) AS identifiable_customers,
+    COUNT(DISTINCT InvoiceNo) AS distinct_invoices,
+    MIN(InvoiceDate) AS first_transaction_date,
+    MAX(InvoiceDate) AS last_transaction_date
+FROM dbo.online_retail_cleaned;
 
-– 6. Identify customers with multiple transactions
+
+-- 2. Check missing values in key fields
 SELECT
-customer_id,
-COUNT(DISTINCT transaction_id) AS transaction_count
-FROM retail_sales
-GROUP BY customer_id
-HAVING COUNT(DISTINCT transaction_id) > 1;
-
-– 7. Calculate customer purchase frequency
-SELECT
-customer_id,
-COUNT(DISTINCT transaction_id) AS purchase_frequency
-FROM retail_sales
-GROUP BY customer_id
-ORDER BY purchase_frequency DESC;
-
-– Note:
-– Queries will be validated and executed after importing
-– the dataset and confirming the actual column names.
+    SUM(CASE WHEN CustomerID IS NULL THEN 1 ELSE 0 END) AS missing_customer_ids,
+    SUM(CASE WHEN InvoiceNo IS NULL THEN 1 ELSE 0 END) AS missing_invoice_numbers,
+    SUM(CASE WHEN InvoiceDate IS NULL THEN 1 ELSE 0 END) AS missing_invoice_dates,
