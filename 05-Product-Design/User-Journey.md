@@ -1,39 +1,56 @@
-E-commerce User Journey Map
+# E-commerce User Journey Map
 
-1. Objective
+## 1. Objective
 
-The objective of this user journey map is to understand the different stages of an e-commerce customer’s shopping experience and identify potential opportunities to improve customer satisfaction and retention.
+The objective of this user journey map is to understand the customer shopping experience, identify potential friction points, and explore opportunities to improve customer satisfaction and retention.
 
-2. Target User
+Special focus is given to the post-purchase and repeat-purchase stages, which inform the proposed Looply product experience.
 
-A first-time customer shopping on an e-commerce platform.
+## 2. Target User
 
-3. Customer Journey
+An e-commerce customer who has previously purchased products and may consider placing another order.
 
-Stage	Customer Action	Possible Pain Point	Improvement Opportunity
-Discovery	Discovers the shopping platform	Difficulty finding relevant products	Personalised product recommendations
-Product Search	Searches and explores products	Too many irrelevant options	Better search and filtering
-Product Selection	Compares products	Lack of confidence in product choice	Reviews and product information
-Checkout	Places an order	Complicated checkout process	Simplified checkout
-Delivery	Tracks the order	Unclear delivery updates	Improved order tracking
-Post-Purchase	Receives and uses the product	Lack of engagement after purchase	Follow-up communication
-Repeat Purchase	Considers shopping again	No strong reason to return	Personalised offers and loyalty rewards
+## 3. Customer Journey
 
-4. Key Observations
+| Stage | Customer Action | Possible Pain Point | Improvement Opportunity |
+|---|---|---|---|
+| Discovery | Explores the shopping platform | Difficulty finding relevant products | Personalised product recommendations |
+| Product Search | Searches and explores products | Too many irrelevant options | Better search and filtering |
+| Product Selection | Compares products | Lack of confidence in product choice | Reviews and detailed product information |
+| Checkout | Places an order | Complicated checkout process | Simplified checkout |
+| Delivery | Tracks and receives the order | Unclear delivery updates | Improved order tracking |
+| Post-Purchase | Uses the purchased product | Limited post-purchase engagement | Follow-up communication |
+| Repeat Purchase | Considers buying previously purchased products again | Difficulty finding and reordering previous purchases | Buy Again feature and simplified reorder experience |
 
-* Product discovery plays an important role in the shopping experience.
-* A complicated checkout process may discourage customers.
-* Delivery transparency can improve customer confidence.
-* Post-purchase engagement may create opportunities for repeat purchases.
+## 4. Key Observations
 
-5. Product Opportunities
+- Product discovery influences the initial shopping experience.
+- A complicated checkout process may discourage customers from completing purchases.
+- Delivery transparency can improve customer confidence.
+- Post-purchase engagement creates opportunities to strengthen customer relationships.
+- Making previously purchased products easier to find may reduce friction in the repeat-purchase journey.
 
-1. Improve product discovery and recommendations.
+## 5. Product Opportunities
+
+1. Improve product discovery through recommendations.
 2. Simplify the checkout experience.
 3. Provide clear order tracking.
 4. Introduce personalised offers.
-5. Encourage repeat purchases through loyalty initiatives.
+5. Make previous purchases easily accessible through a Buy Again feature.
+6. Simplify the repeat-order process.
 
-6. Status
+## 6. Connection to Proposed Product – Looply
 
-Initial user journey mapped. Pain points and opportunities are hypotheses that require customer validation.
+The journey map informs the proposed Looply experience, which focuses on simplifying repeat purchases.
+
+The Figma prototype demonstrates the following customer journey:
+
+**Home → Buy Again → Order Summary → Order Confirmation**
+
+Each screen represents a step in helping customers rediscover previously purchased products and complete another order conveniently.
+
+## 7. Status & Limitations
+
+Initial user journey mapped as part of the product discovery process.
+
+Pain points and improvement opportunities are hypotheses based on the project analysis and require customer interviews and usability testing for validation.
