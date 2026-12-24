@@ -1,110 +1,116 @@
-User Personas
+# User Personas
 
-1. Objective
+## 1. Objective
 
-The objective of creating user personas is to understand different types of customers, their shopping behaviour, needs, motivations, and challenges.
+The objective of creating user personas is to understand different types of e-commerce customers, their shopping behaviour, needs, motivations, and potential challenges.
 
-These personas will help guide product decisions and customer retention strategies.
+These preliminary personas help guide product decisions, feature prioritisation, and customer retention strategies.
 
-Note: The personas below are preliminary research hypotheses and will need validation through actual customer data and research.
+**Note:** All personas are hypothetical representations created for this project. They are not based on individual customer interviews and require validation through actual customer research.
 
-2. Persona 1: The First-Time Shopper
+## 2. Persona 1: The First-Time Shopper
 
-Name: Aisha Khan
-Age: 23
-Occupation: Working Professional
+**Name:** Aisha Khan  
+**Age:** 23  
+**Occupation:** Working Professional
 
-Behaviour
+### Behaviour
+- Shops online occasionally.
+- Compares prices across platforms.
+- Reads product reviews before purchasing.
+- Usually makes small purchases.
 
-* Shops online occasionally.
-* Compares prices across platforms.
-* Reads product reviews before purchasing.
-* Usually makes small purchases.
+### Goals
+- Find quality products at reasonable prices.
+- Have a smooth shopping experience.
+- Receive products on time.
 
-Goals
+### Pain Points
+- Uncertainty about product quality.
+- Delayed deliveries.
+- Difficulty finding relevant products.
 
-* Find quality products at reasonable prices.
-* Have a smooth shopping experience.
-* Receive products on time.
+### Product Opportunity
 
-Pain Points
+Improve product information, reviews, and delivery transparency to build customer trust and encourage future purchases.
 
-* Uncertainty about product quality.
-* Delayed deliveries.
-* Difficulty finding relevant products.
+## 3. Persona 2: The Price-Conscious Shopper
 
-Product Opportunity
+**Name:** Rahul Sharma  
+**Age:** 26  
+**Occupation:** Student
 
-Improve product information, reviews, and delivery transparency to build customer trust.
+### Behaviour
+- Frequently compares prices.
+- Looks for discounts and offers.
+- Prefers affordable products.
+- Uses Cash on Delivery when available.
 
-3. Persona 2: The Price-Conscious Shopper
+### Goals
+- Get the best value for money.
+- Find affordable products.
+- Save money through relevant offers and rewards.
 
-Name: Rahul Sharma
-Age: 26
-Occupation: Student
+### Pain Points
+- High delivery charges.
+- Limited discounts.
+- Unexpected additional costs.
 
-Behaviour
+### Product Opportunity
 
-* Frequently compares prices.
-* Looks for discounts and offers.
-* Prefers affordable products.
-* Uses Cash on Delivery when available.
+Explore relevant offers, transparent pricing, and loyalty rewards to improve perceived value and customer engagement.
 
-Goals
+## 4. Persona 3: The Convenience-Focused Repeat Shopper
 
-* Get the best value for money.
-* Find affordable products.
-* Save money through offers and rewards.
+**Name:** Sara Ahmed  
+**Age:** 30  
+**Occupation:** Marketing Professional
 
-Pain Points
+### Behaviour
+- Shops online regularly.
+- Frequently purchases products she has bought before.
+- Prefers quick and convenient shopping experiences.
+- Values reliable delivery and simple checkout processes.
 
-* High delivery charges.
-* Limited discounts.
-* Unexpected additional costs.
+### Goals
+- Save time when shopping.
+- Easily find previously purchased products.
+- Complete repeat purchases with minimal effort.
+- Track orders conveniently.
 
-Product Opportunity
+### Pain Points
+- Difficulty rediscovering previously purchased products.
+- Repeating the same product search process.
+- Complicated checkout processes.
+- Unclear delivery updates.
 
-Explore relevant offers, transparent pricing, and loyalty rewards.
+### Product Opportunity
 
-4. Persona 3: The Convenience-Focused Shopper
+Introduce a Buy Again feature and simplified reorder journey to make repeat purchases more convenient.
 
-Name: Sara Ahmed
-Age: 30
-Occupation: Marketing Professional
+## 5. Key Insights
 
-Behaviour
+The preliminary personas highlight three potential customer priorities:
 
-* Shops online regularly.
-* Prefers quick and convenient purchases.
-* Uses product recommendations.
-* Values reliable delivery.
+1. **Trust:** Reliable product information and quality assurance.
+2. **Value:** Affordable products, transparent pricing, and relevant offers.
+3. **Convenience:** Faster product discovery and easier repeat purchases.
 
-Goals
+The convenience-focused repeat shopper represents the primary user segment addressed by the proposed Looply experience.
 
-* Save shopping time.
-* Find relevant products quickly.
-* Track orders easily.
+## 6. Connection to Proposed Product – Looply
 
-Pain Points
+Looply focuses primarily on customers who want to purchase previously bought products again without repeating the entire product discovery process.
 
-* Complicated checkout processes.
-* Unclear delivery updates.
-* Irrelevant product recommendations.
+The proposed experience addresses this need through:
 
-Product Opportunity
+- Easy access to previously purchased products.
+- A dedicated Buy Again section.
+- A simplified reorder journey.
+- Clear order summary and confirmation screens.
 
-Explore personalised recommendations, simplified checkout, and improved order tracking.
+## 7. Research Status
 
-5. Key Insights
+Initial hypothetical user personas created.
 
-The preliminary personas highlight three customer priorities:
-
-1. Trust and product quality.
-2. Affordability and value.
-3. Convenience and personalised experiences.
-
-These priorities will be investigated further using customer research and actual transaction data.
-
-6. Research Status
-
-Initial user personas created. Customer validation pending.
+Further customer interviews, behavioural research, and validation are required to confirm these customer needs and assumptions.
