@@ -1,39 +1,45 @@
-E-commerce Product Analytics & Customer Retention
+# E-commerce Product Analytics & Customer Retention
 
-Product Management | Product Analytics | SQL | Data-Driven Decision Making
+### Turning Customer Data into Product Insights
 
-1. Project Overview
+**Product Management | Product Analytics | SQL | Customer Retention**
 
-This project focuses on understanding customer behaviour and improving customer retention in an e-commerce business.
+---
 
-The objective is to analyse customer purchasing patterns, identify potential retention challenges, and develop data-driven product recommendations to improve the overall customer experience.
+## About the Project
 
-2. Business Problem
+How can an e-commerce business encourage customers to purchase again?
 
-E-commerce businesses often struggle to convert first-time customers into repeat customers.
+This project explores that question through customer behaviour analysis, SQL, product research, and product design.
 
-Understanding why customers do not return, what influences purchasing decisions, and where improvements can be made is important for sustainable business growth.
+Using the UCI Online Retail dataset, I analysed purchasing patterns and repeat-customer behaviour to identify opportunities for improving the repeat-purchase experience.
 
-This project explores these challenges through product thinking and data analysis.
+Based on these insights, I developed **Looply** — a proposed product experience designed to make repeat purchases simpler and more convenient.
 
-3. Project Objectives
+## The Business Problem
 
-* Analyse customer purchasing behaviour.
-* Understand repeat purchase patterns.
-* Identify potential customer retention challenges.
-* Explore opportunities to improve the customer experience.
-* Develop product improvement recommendations.
-* Define KPIs to measure product success.
+Customer acquisition is only one part of e-commerce growth. Encouraging existing customers to return and purchase again is equally important.
 
-4. Tools & Technologies
+Customers may experience friction when trying to rediscover previously purchased products and place repeat orders.
 
-* SQL / Transact-SQL
-* Microsoft Excel
-* Power BI
-* Figma
-* GitHub
+This project explores how data analysis and product thinking can help address that challenge.
 
-5. Project Approach
+## Project Objectives
+
+- Understand customer purchasing behaviour.
+- Analyse repeat-purchase patterns using SQL.
+- Identify potential customer retention opportunities.
+- Translate data insights into product recommendations.
+- Design a simplified repeat-purchase experience.
+- Define KPIs to evaluate proposed product success.
+
+## Tools & Technologies
+
+- **SQL / SQLite** – Data analysis and customer behaviour insights.
+- **Figma** – UI wireframing and interactive prototyping.
+- **GitHub** – Project documentation and version control.
+
+## Project Approach
 
 1. Problem Discovery
 2. Market Research
@@ -42,26 +48,53 @@ This project explores these challenges through product thinking and data analysi
 5. SQL Data Analysis
 6. Product Insights
 7. Feature Prioritisation
-8. Product Roadmap
-9. Final Recommendations
+8. Product Design & Wireframing
+9. Product Roadmap
+10. Final Recommendations
 
-6. Expected Deliverables
+## Proposed Product Solution – Looply
 
-* Business Problem Statement
-* Market Research
-* Competitor Analysis
-* Customer Analysis
-* SQL Queries
-* Data Analytics Dashboard
-* Product Requirements Document (PRD)
-* Product Improvement Recommendations
-* Product Roadmap
+Looply is a conceptual e-commerce experience designed to simplify repeat purchases.
 
-7. Project Status
+The prototype demonstrates a four-screen customer journey:
 
-In Progress
+**Home → Buy Again → Order Summary → Order Confirmation**
 
-⸻
+The experience focuses on helping customers rediscover previously purchased products and complete repeat orders more conveniently.
 
-Created by: Nawwaf Ansari
-Focus: Product Management & Product Analytics
+### Product Screens & Prototype
+
+Explore the four designed screens and interactive prototype in the [Product Design folder](./05-Product-Design/).
+
+[View Interactive Figma Prototype](https://www.figma.com/proto/5r1dCYjAKHwoajkympl5aT/E-commerce-Customer-Retention-%E2%80%93-Product-Wireframes?node-id=0-1&t=miH7N9b2p2USSrS0-1)
+
+## Key Deliverables
+
+- Business Problem Statement
+- Market Research & Competitor Analysis
+- Customer Behaviour Analysis
+- SQL Queries & CSV Results
+- Dataset Overview & SQL Validation Report
+- Product Requirements & Feature Prioritisation
+- Customer Journey Map
+- Four Figma Product Screens
+- Interactive Figma Prototype
+- Product Roadmap
+- Final Product Recommendations
+
+## Project Status
+
+**Core project work completed:**
+
+- Problem discovery and research documentation
+- SQL-based customer behaviour analysis
+- Product insights and recommendations
+- Four product screens and interactive prototype
+- Product roadmap and final report
+
+**Future scope:** Customer interviews, usability testing, technical implementation, and evaluation of actual business impact.
+
+---
+
+**Created by Nawwaf Ansari**  
+*Product Management & Product Analytics*
