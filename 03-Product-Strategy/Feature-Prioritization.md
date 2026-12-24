@@ -1,49 +1,58 @@
-Feature Prioritisation
+# Feature Prioritisation
 
-1. Objective
+## 1. Objective
 
 The objective of feature prioritisation is to identify which proposed product features should be developed first based on their expected user impact and implementation effort.
 
-This initial prioritisation is based on preliminary research and product hypotheses. It will need further validation.
+This prioritisation is based on preliminary market research, customer behaviour analysis, and product hypotheses. Further customer validation and technical assessment will be required.
 
-2. Proposed Features
+## 2. Proposed Features
 
-Feature	Expected User Impact	Estimated Effort	Priority
-Personalised Product Recommendations	High	Medium	High
-Loyalty Rewards Programme	High	High	Medium
-Improved Order Tracking	High	Medium	High
-Personalised Offers	Medium	Low	High
-One-Click Reordering	Medium	Low	High
+| Feature | Expected User Impact | Estimated Effort | Priority |
+|---|---|---|---|
+| Buy Again Feature | High | Low | P0 |
+| Simplified Reorder Flow | High | Medium | P0 |
+| Personalised Product Recommendations | High | Medium | P1 |
+| Improved Order Tracking | Medium | Medium | P1 |
+| Personalised Offers | Medium | Low | P2 |
+| Loyalty Rewards Programme | Medium | High | P2 |
 
-3. Prioritisation Method
+*P0 = Highest priority, P1 = Next priority, P2 = Future consideration.*
+
+## 3. Prioritisation Method
 
 Features are evaluated using two factors:
 
-* Impact: How much value the feature could provide to users and the business.
-* Effort: How much time and development work may be required.
+- **Impact:** The expected value a feature could provide to customers and the business.
+- **Effort:** The estimated time, resources, and development work required.
 
-Features with high expected impact and low estimated effort are generally prioritised first.
+Features with high expected impact and relatively low implementation effort are generally prioritised earlier.
 
-4. Initial Priority Order
+## 4. Initial Priority Order
 
-1. Personalised Offers
-2. One-Click Reordering
-3. Improved Order Tracking
-4. Personalised Product Recommendations
-5. Loyalty Rewards Programme
+1. **Buy Again Feature:** Helps customers easily rediscover previously purchased products.
+2. **Simplified Reorder Flow:** Reduces friction when placing repeat orders.
+3. **Personalised Product Recommendations:** Helps customers discover relevant products.
+4. **Improved Order Tracking:** Provides better visibility into order progress.
+5. **Personalised Offers:** Creates opportunities for relevant customer engagement.
+6. **Loyalty Rewards Programme:** Supports longer-term customer retention.
 
-5. Reasoning
+## 5. Reasoning
 
-Personalised offers and one-click reordering are initially prioritised because they may encourage repeat purchases without requiring a large feature implementation.
+The Buy Again feature and simplified reorder flow are prioritised because they directly address the repeat-purchase friction explored in this project.
 
-Improved order tracking and personalised recommendations may also improve the shopping experience.
+These features also form the foundation of the proposed Looply experience.
 
-A loyalty rewards programme could provide long-term retention benefits but may require greater development effort.
+Personalised recommendations and improved order tracking could further enhance the shopping experience.
 
-6. Important Note
+Personalised offers and loyalty rewards may support customer engagement and retention over time, but their value and implementation requirements need further investigation.
 
-This prioritisation is an initial product hypothesis. Actual priority decisions should be reviewed after analysing customer data, user feedback, business impact and technical feasibility.
+## 6. Important Note
 
-7. Status
+This prioritisation represents an initial product hypothesis rather than a validated development plan.
 
-Initial feature prioritisation completed. Further validation pending.
+Actual priority decisions should be reviewed based on customer feedback, usability testing, business impact, technical feasibility, and available resources.
+
+## 7. Status
+
+Initial feature prioritisation completed. Proposed priorities are aligned with the Looply product concept. Further customer validation and technical assessment remain pending.
