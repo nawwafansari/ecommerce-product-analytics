@@ -24,6 +24,19 @@ Customers may experience friction when trying to rediscover previously purchased
 
 This project explores how data analysis and product thinking can help address that challenge.
 
+## Key Analytical Findings
+
+Analysis of 4,338 identifiable customers revealed:
+
+| Metric | Finding |
+|---|---:|
+| One-time customers | 34.42% |
+| Repeat customers | 65.58% |
+| Average invoices per customer | 4.27 |
+| Repeat-customer revenue contribution | 93.09% |
+
+These findings describe purchasing behaviour across the dataset's full observation period. They are not fixed-period retention rates or proof of why customers return.
+
 ## Project Objectives
 
 - Understand customer purchasing behaviour.
@@ -36,8 +49,11 @@ This project explores how data analysis and product thinking can help address th
 ## Tools & Technologies
 
 - **SQL / SQLite** – Data analysis and customer behaviour insights.
+- **Microsoft SQL Server T-SQL** – Reusable SQL analysis scripts.
 - **Figma** – UI wireframing and interactive prototyping.
 - **GitHub** – Project documentation and version control.
+
+*The analysis was executed using SQLite. The saved T-SQL script has not been executed in Microsoft SQL Server.*
 
 ## Project Approach
 
@@ -58,43 +74,4 @@ Looply is a conceptual e-commerce experience designed to simplify repeat purchas
 
 The prototype demonstrates a four-screen customer journey:
 
-**Home → Buy Again → Order Summary → Order Confirmation**
-
-The experience focuses on helping customers rediscover previously purchased products and complete repeat orders more conveniently.
-
-### Product Screens & Prototype
-
-Explore the four designed screens and interactive prototype in the [Product Design folder](./05-Product-Design/).
-
-[View Interactive Figma Prototype](https://www.figma.com/proto/5r1dCYjAKHwoajkympl5aT/E-commerce-Customer-Retention-%E2%80%93-Product-Wireframes?node-id=0-1&t=miH7N9b2p2USSrS0-1)
-
-## Key Deliverables
-
-- Business Problem Statement
-- Market Research & Competitor Analysis
-- Customer Behaviour Analysis
-- SQL Queries & CSV Results
-- Dataset Overview & SQL Validation Report
-- Product Requirements & Feature Prioritisation
-- Customer Journey Map
-- Four Figma Product Screens
-- Interactive Figma Prototype
-- Product Roadmap
-- Final Product Recommendations
-
-## Project Status
-
-**Core project work completed:**
-
-- Problem discovery and research documentation
-- SQL-based customer behaviour analysis
-- Product insights and recommendations
-- Four product screens and interactive prototype
-- Product roadmap and final report
-
-**Future scope:** Customer interviews, usability testing, technical implementation, and evaluation of actual business impact.
-
----
-
-**Created by Nawwaf Ansari**  
-*Product Management & Product Analytics*
+**Home → Buy
