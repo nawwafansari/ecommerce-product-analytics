@@ -43,14 +43,16 @@ An e-commerce customer who has previously purchased products and may consider pl
 
 The journey map informs the proposed Looply experience, which focuses on simplifying repeat purchases.
 
-The Figma prototype demonstrates the following customer journey:
+The Figma prototype demonstrates the core repeat-purchase journey through four screens:
 
 **Home → Buy Again → Order Summary → Order Confirmation**
 
-Each screen represents a step in helping customers rediscover previously purchased products and complete another order conveniently.
+The screens illustrate how customers can rediscover previously purchased products, review their order, and proceed through a simplified repeat-order experience.
 
 ## 7. Status & Limitations
 
-Initial user journey mapped as part of the product discovery process.
+The initial user journey has been mapped as part of the product discovery process.
 
-Pain points and improvement opportunities are hypotheses based on the project analysis and require customer interviews and usability testing for validation.
+The journey map represents a hypothesised customer experience. Pain points and improvement opportunities are based on project analysis and product assumptions, not validated customer interviews.
+
+Customer interviews and usability testing are required to validate the journey and proposed improvements.
