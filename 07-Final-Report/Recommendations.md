@@ -1,85 +1,116 @@
-E-commerce Customer Retention – Final Recommendations
+# E-commerce Customer Retention – Final Recommendations
 
-1. Project Overview
+## 1. Project Overview
 
-This project explores customer retention challenges in e-commerce platforms and proposes product improvements to encourage repeat purchases and improve the overall shopping experience.
+This project explores customer retention challenges in e-commerce and proposes product improvements to encourage repeat purchases and improve the overall shopping experience.
 
-2. Problem Identified
+The project uses transaction data analysis, market research and product design to develop a proposed solution called **Looply**.
 
-Some customers may make an initial purchase but fail to return for subsequent purchases.
+## 2. Problem Identified
 
-The reasons behind this behaviour require further investigation through customer research and transaction data analysis.
+Customer retention and repeat purchasing are important aspects of e-commerce business growth.
 
-3. Research & Analysis
+The project explores how customers can be encouraged to make repeat purchases by reducing friction in the repurchase journey.
 
-The project covers:
+One identified opportunity is to make previously purchased products easier to rediscover and reorder.
 
-* Initial e-commerce market research.
-* Competitor analysis of Amazon, Flipkart and Meesho.
-* Identification of hypothetical customer personas.
-* Product requirements and feature prioritisation.
-* Customer journey mapping.
-* Initial data analysis framework.
+## 3. Research & Analysis
 
-4. Proposed Product Improvements
+The project covers the following activities:
 
-1. Personalised Product Recommendations
+- E-commerce market research.
+- Competitor analysis of Amazon, Flipkart and Meesho.
+- Development of hypothetical customer personas.
+- Product requirements and feature prioritisation.
+- Customer journey mapping.
+- Analysis of the UCI Online Retail transaction dataset using SQL.
+- Customer purchase and repeat-purchase behaviour analysis.
 
-Suggest relevant products based on customer interests and purchasing behaviour.
+The data analysis provides a foundation for identifying customer purchasing patterns and exploring product opportunities.
 
-2. Personalised Offers
+## 4. Proposed Product Solution – Looply
 
-Provide relevant discounts and offers to encourage repeat purchases.
+Looply is a proposed e-commerce experience focused on simplifying repeat purchases.
 
-3. Improved Order Tracking
+The conceptual product experience includes four screens:
 
-Make delivery information clearer and more accessible.
+1. **Home Screen:** Provides product discovery and quick access to the Buy Again feature.
+2. **Buy Again Screen:** Helps customers rediscover previously purchased products.
+3. **Order Summary Screen:** Displays product, delivery and payment information before checkout.
+4. **Order Confirmation Screen:** Confirms successful order placement.
 
-4. One-Click Reordering
+The proposed product journey is:
 
-Allow customers to conveniently reorder previously purchased products.
+**Home → Buy Again → Order Summary → Order Confirmation**
 
-5. Loyalty Rewards
+## 5. Proposed Product Improvements
 
-Introduce rewards and benefits to encourage long-term engagement.
+Based on the research and analysis, the following improvements are proposed:
 
-5. Key Success Metrics
+1. **One-Click Reordering:** Make previously purchased products easier to reorder.
+2. **Personalised Product Recommendations:** Suggest relevant products based on purchasing behaviour.
+3. **Personalised Offers:** Explore relevant discounts and offers to encourage repeat purchases.
+4. **Improved Order Tracking:** Make delivery information clearer and more accessible.
+5. **Loyalty Rewards:** Explore rewards and benefits to encourage long-term engagement.
 
-The proposed improvements can be evaluated using:
+## 6. Key Success Metrics
 
-* Repeat Purchase Rate
-* Customer Retention Rate
-* Purchase Frequency
-* Average Order Value
-* Customer Lifetime Value
+The proposed solution can be evaluated using:
 
-6. Expected Business Impact
+- Repeat Purchase Rate.
+- Customer Retention Rate.
+- Purchase Frequency.
+- Average Order Value (AOV).
+- Customer Lifetime Value (CLV).
+- Buy Again Adoption Rate.
+- Reorder Completion Rate.
 
-If validated and implemented successfully, these improvements could:
+These are proposed success metrics and have not yet been measured for Looply.
 
-* Encourage repeat purchases.
-* Improve customer experience.
-* Increase customer engagement.
-* Strengthen customer loyalty.
-* Support long-term business growth.
+## 7. Expected Business Impact
+
+If validated and implemented successfully, the proposed improvements could:
+
+- Encourage repeat purchases.
+- Reduce friction in the repurchase journey.
+- Improve the customer shopping experience.
+- Increase customer engagement.
+- Support long-term customer loyalty.
 
 These are expected outcomes, not measured project results.
 
-7. Limitations
+## 8. Limitations
 
-* Customer personas are hypothetical.
-* Dataset analysis and validation are pending.
-* Proposed features have not been implemented or tested.
-* Actual business impact has not been measured.
+- Customer personas are hypothetical.
+- Transaction data reflects historical purchasing behaviour and does not establish the causes of customer behaviour.
+- Proposed product features have not been implemented in a live e-commerce platform.
+- The Figma prototype demonstrates a conceptual experience and has not undergone customer usability testing.
+- Actual improvements in retention and business performance have not been measured.
 
-8. Conclusion
+## 9. Conclusion
 
 This project demonstrates a structured Product Management approach to exploring an e-commerce customer retention problem.
 
-It covers problem discovery, market research, competitor analysis, product strategy, feature prioritisation, data analytics planning, user journey mapping and product roadmap development.
+It brings together problem discovery, market research, competitor analysis, SQL-based data analytics, product strategy, feature prioritisation, user journey mapping, wireframing and roadmap development.
 
-Further customer validation and data analysis are required before finalising product decisions.
+The proposed Looply experience translates insights and identified opportunities into a conceptual product solution focused on simplifying repeat purchases.
 
-9. Project Status
+Further customer validation, usability testing and technical feasibility assessment would be required before implementation.
 
-Initial Product Management case study documentation completed. Data validation, visual wireframes and feature testing remain pending.
+## 10. Project Status
+
+**Completed:**
+- Problem discovery and research documentation.
+- Market and competitor research.
+- Product strategy and requirements.
+- SQL-based data analysis and validation documentation.
+- Product design and four Figma wireframes.
+- Interactive prototype with connected navigation.
+- Product roadmap.
+- Final recommendations.
+
+**Next Steps:**
+- Conduct customer interviews and usability testing.
+- Validate proposed features and priorities.
+- Assess technical feasibility.
+- Evaluate product performance after implementation.
