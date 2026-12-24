@@ -1,98 +1,138 @@
-Product Requirements Document (PRD)
+# Product Requirements Document (PRD)
 
-1. Product Overview
+## 1. Product Overview
 
-Product Concept: E-commerce Customer Retention Improvement System
+**Product Name:** Looply
 
-The proposed solution aims to improve customer retention by identifying customer behaviour patterns and introducing features that encourage repeat purchases.
+**Product Type:** Conceptual E-commerce Repeat-Purchase Experience
 
-2. Problem Statement
+**Product Vision:**
 
-E-commerce platforms may struggle to convert first-time buyers into repeat customers.
+Looply aims to simplify repeat purchases by helping customers rediscover previously purchased products and complete reorders through a convenient shopping experience.
 
-Customers may not return due to various factors, including shopping experience, product relevance, delivery expectations, and pricing.
+The proposed solution is based on customer behaviour analysis, market research, and identified opportunities to improve customer retention.
 
-The proposed solution will explore ways to address these challenges.
+## 2. Problem Statement
 
-3. Product Goals
+E-commerce platforms may struggle to encourage customers to return after their initial purchase.
 
-* Improve repeat purchase behaviour.
-* Enhance customer shopping experience.
-* Encourage customer engagement.
-* Improve product discovery.
-* Increase long-term customer retention.
+One potential source of friction is the difficulty of rediscovering previously purchased products and placing repeat orders conveniently.
 
-4. Target Users
+This project explores how a simplified repeat-purchase experience could address this challenge and improve the overall customer journey.
 
-* First-time shoppers.
-* Price-conscious shoppers.
-* Convenience-focused shoppers.
-* Inactive customers.
+## 3. Product Goals
 
-5. Proposed Features
+- Make previously purchased products easier to access.
+- Simplify the repeat-purchase process.
+- Reduce friction in the reorder journey.
+- Improve the overall shopping experience.
+- Encourage repeat-purchase behaviour.
+- Define measurable indicators of product success.
 
-Feature 1: Personalised Product Recommendations
+## 4. Target Users
 
-Recommend products based on customer interests and previous purchases.
+- **First-time shoppers:** Customers who have recently made their first purchase.
+- **Repeat customers:** Customers who have purchased from the platform previously.
+- **Convenience-focused shoppers:** Customers who value quick and simple shopping experiences.
+- **Inactive customers:** Customers who have not made a purchase for an extended period.
 
-Feature 2: Customer Loyalty Rewards
+These are preliminary user segments and require further validation.
 
-Introduce reward points or benefits to encourage repeat purchases.
+## 5. Proposed Features
 
-Feature 3: Improved Order Tracking
+### Feature 1: Buy Again
 
-Provide clear delivery updates and estimated delivery information.
+Display previously purchased products so customers can easily rediscover items they may want to purchase again.
 
-Feature 4: Personalised Offers
+### Feature 2: Simplified Reorder Flow
 
-Provide relevant offers based on customer preferences and shopping behaviour.
+Allow customers to move from selecting a previously purchased product to order confirmation through a straightforward process.
 
-Feature 5: Reorder Suggestions
+### Feature 3: Personalised Product Recommendations
 
-Make it easier for customers to purchase previously ordered products again.
+Suggest relevant products based on customer interests and previous purchasing behaviour.
 
-6. Functional Requirements
+### Feature 4: Improved Order Tracking
 
-The proposed system should:
+Provide clear order status and estimated delivery information.
 
-* Display personalised product recommendations.
-* Track customer reward points.
-* Display order status and delivery updates.
-* Provide relevant promotional offers.
-* Display previously purchased products.
+### Feature 5: Personalised Offers
 
-7. Success Metrics
+Explore relevant promotional offers based on customer preferences and shopping behaviour.
 
-We will evaluate the proposed solution using:
+## 6. Functional Requirements
 
-* Repeat Purchase Rate.
-* Customer Retention Rate.
-* Purchase Frequency.
-* Average Order Value (AOV).
-* Customer Lifetime Value (CLV).
+The proposed experience should:
 
-8. Scope
+- Display a Buy Again option on the home screen.
+- Show a list of previously purchased products.
+- Display relevant product information and pricing.
+- Allow customers to select a product for reordering.
+- Display an order summary before confirmation.
+- Provide an order confirmation screen after successful order placement.
 
-Initial Scope:
+Additional future requirements may include personalised recommendations, offers, and improved order tracking.
 
-* Customer behaviour analysis.
-* Personalised recommendations.
-* Loyalty rewards.
-* Order tracking improvements.
-* Reorder functionality.
+## 7. User Journey
 
-Out of Scope:
+The initial Figma prototype demonstrates the following flow:
 
-* Building a complete e-commerce platform.
-* Managing warehouse operations.
-* Developing payment infrastructure.
+**Home → Buy Again → Order Summary → Order Confirmation**
 
-9. Assumptions
+1. The customer opens the home screen.
+2. The customer selects Buy Again.
+3. Previously purchased products are displayed.
+4. The customer selects a product and reviews the order summary.
+5. The customer completes the proposed order journey and reaches the confirmation screen.
 
-The proposed features are based on preliminary market research and hypothetical customer personas.
+## 8. Success Metrics
 
-Their actual impact and priority must be validated through customer research and data analysis.
+The following metrics are proposed to evaluate the product after implementation:
 
-10. Project Status
+- Repeat Purchase Rate
+- Customer Retention Rate
+- Purchase Frequency
+- Average Order Value (AOV)
+- Customer Lifetime Value (CLV)
+- Buy Again Feature Adoption Rate
+- Reorder Completion Rate
 
-Initial PRD drafted. Feature validation and prioritisation pending.
+These metrics have not been measured for the Looply concept.
+
+## 9. Scope
+
+**Initial Product Scope:**
+
+- Buy Again functionality.
+- Display of previously purchased products.
+- Simplified reorder journey.
+- Order summary.
+- Order confirmation.
+
+**Future Scope:**
+
+- Personalised product recommendations.
+- Personalised offers.
+- Improved order tracking.
+- Loyalty rewards.
+
+**Out of Scope:**
+
+- Building a complete e-commerce platform.
+- Managing warehouse operations.
+- Developing payment infrastructure.
+- Actual backend development and order processing.
+
+## 10. Assumptions & Limitations
+
+- Proposed features are based on preliminary research and transaction data analysis.
+- User personas are hypothetical.
+- Transaction data identifies purchasing patterns but does not establish customer motivations.
+- The Figma prototype represents a conceptual experience, not a functional e-commerce application.
+- Customer validation and usability testing are required before implementation.
+
+## 11. Project Status
+
+Initial PRD completed. Core product concept, feature prioritisation, four Figma screens, and interactive prototype completed.
+
+Customer validation, usability testing, technical feasibility assessment, and actual product implementation remain future steps.
