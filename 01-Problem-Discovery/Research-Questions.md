@@ -1,39 +1,50 @@
-Research Questions
+# Research Questions
 
-1. Customer Behaviour
+## 1. Customer Behaviour
 
-* How frequently do customers purchase products?
-* What percentage of customers make repeat purchases?
-* How long does it take customers to make their second purchase?
+- How frequently do customers purchase products?
+- What percentage of customers make repeat purchases?
+- How many purchases do customers make on average?
+- How much time passes between a customer's first and second purchase?
 
-2. Customer Retention
+## 2. Customer Retention
 
-* Why might customers stop purchasing from an e-commerce platform?
-* Which customer groups have lower retention?
-* What factors could encourage customers to return?
+- Which customer groups show lower repeat-purchase activity?
+- What purchasing patterns distinguish repeat customers from one-time customers?
+- What potential factors could influence customers to stop purchasing?
+- What could encourage customers to return?
 
-3. Shopping Experience
+## 3. Shopping Experience
 
-* Does delivery time influence customer satisfaction?
-* Do product reviews and ratings influence purchasing decisions?
-* How might the checkout experience affect purchase completion?
+- How might delivery time influence customer satisfaction?
+- Do product reviews and ratings influence purchasing decisions?
+- How might checkout complexity affect purchase completion?
+- What difficulties might customers experience when trying to reorder previously purchased products?
 
-4. Business Performance
+## 4. Business Performance
 
-* What is the repeat purchase rate?
-* What is the average order value?
-* Which product categories attract returning customers?
+- What is the repeat purchase rate?
+- What is the average order value?
+- Which product categories attract returning customers?
+- What proportion of revenue comes from repeat customers?
 
-5. Product Improvement
+## 5. Product Improvement
 
-* What features could encourage repeat purchases?
-* Could personalised recommendations improve customer engagement?
-* How could the platform improve the post-purchase experience?
+- What features could encourage repeat purchases?
+- Could personalised recommendations improve customer engagement?
+- How could a Buy Again feature simplify the reordering process?
+- How could the platform improve the post-purchase experience?
 
-6. Research Objective
+## 6. Research Objective
 
-To investigate customer purchasing behaviour, identify retention challenges, and discover opportunities for product improvements using research and data analysis.
+To investigate customer purchasing behaviour, understand potential retention challenges, and identify opportunities for product improvements through market research and transaction data analysis.
 
-7. Status
+## 7. Research Limitations
 
-Research questions defined. Data validation pending.
+Transaction data can reveal purchasing patterns but cannot independently explain customer motivations, satisfaction, or reasons for not returning.
+
+Questions involving customer preferences, delivery satisfaction, reviews, and checkout experience require additional customer research and validation.
+
+## 8. Status
+
+Research questions defined. SQL-based transaction analysis completed. Further customer research and validation remain pending.
